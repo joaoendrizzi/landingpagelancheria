@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lancheria Sabor Único - O Melhor Lanche da Cidade!</title>
+    <meta name="description" content="Venha provar os lanches mais deliciosos da cidade. Hambúrgueres artesanais, porções generosas e muito mais!">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="nav-logo">
+                <img src="logo.png" alt="Logo Sabor Único" class="logo-img">
+                Sabor Único
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li class="nav-item"><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                <li class="nav-item"><a href="#depoimentos" class="nav-link">Clientes</a></li>
+                <li class="nav-item"><a href="#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>O Sabor que Conquista a Cidade</h1>
+                <p>Hambúrgueres artesanais, porções crocantes e o tempero que só a gente tem.</p>
+                <a href="#cardapio" class="btn-primary">Ver Cardápio</a>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section id="sobre" class="about-section">
+            <div class="container">
+                <h2 class="reveal">Nossa Paixão é o Sabor</h2>
+                <p class="reveal">
+                    Desde 2015, a Lancheria Sabor Único se dedica a criar lanches memoráveis. Usamos ingredientes frescos e selecionados de fornecedores locais para garantir a máxima qualidade em cada mordida. Nossa paixão é ver o sorriso no rosto de cada cliente satisfeito.
+                </p>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section id="cardapio" class="menu-section">
+            <div class="container">
+                <h2 class="reveal">Nosso Cardápio</h2>
+                <div class="menu-filter reveal">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="burgers">Hambúrgueres</button>
+                    <button class="filter-btn" data-filter="sides">Porções</button>
+                    <button class="filter-btn" data-filter="drinks">Bebidas</button>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item reveal" data-category="burgers">
+                        <img src="lanche-burguer.jpeg" alt="X-Salada Monstro">
+                        <div class="item-content">
+                            <h3>X-Salada Monstro</h3>
+                            <p>Pão brioche, hambúrguer de 180g, queijo cheddar, alface, tomate, cebola roxa e nosso molho especial.</p>
+                            <span class="price">R$ 28,00</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item reveal" data-category="burgers">
+                        <img src="burguer-duplo.jpg" alt="Duplo Bacon Cheddar">
+                        <div class="item-content">
+                            <h3>Duplo Bacon Cheddar</h3>
+                            <p>Dois hambúrgueres de 150g, dobro de cheddar, fatias de bacon crocante e molho barbecue no pão australiano.</p>
+                            <span class="price">R$ 35,00</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item reveal" data-category="burgers">
+                        <img src="frango-crocante.jpg" alt="Frango Crocante">
+                        <div class="item-content">
+                            <h3>Frango Crocante</h3>
+                            <p>Filé de frango empanado super crocante, alface americana, picles de pepino e maionese de alho no pão brioche.</p>
+                            <span class="price">R$ 26,00</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item reveal" data-category="sides">
+                        <img src="lanche-fritas.jpg" alt="Batata Frita com Cheddar e Bacon">
+                        <div class="item-content">
+                            <h3>Fritas com Cheddar e Bacon</h3>
+                            <p>Porção generosa de batatas crocantes cobertas com cheddar cremoso e bacon em cubos.</p>
+                            <span class="price">R$ 22,00</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item reveal" data-category="sides">
+                        <img src="aneis-cebola.jpg" alt="Anéis de Cebola">
+                        <div class="item-content">
+                            <h3>Anéis de Cebola</h3>
+                            <p>Anéis de cebola dourados e crocantes, acompanhados do nosso delicioso molho rosé da casa.</p>
+                            <span class="price">R$ 20,00</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item reveal" data-category="sides">
+                        <img src="nuggets-frango.jpg" alt="Nuggets de Frango">
+                        <div class="item-content">
+                            <h3>Nuggets de Frango (10 un)</h3>
+                            <p>Dez unidades de nuggets de frango sequinhos e macios por dentro. Acompanha molho barbecue.</p>
+                            <span class="price">R$ 18,00</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item reveal" data-category="drinks">
+                        <img src="lanche-bebida.jpeg" alt="Milk-shake de Chocolate">
+                        <div class="item-content">
+                           <h3>Milk-shake de Chocolate</h3>
+                           <p>O clássico milk-shake cremoso feito com sorvete de chocolate e calda especial.</p>
+                           <span class="price">R$ 18,00</span>
+                        </div>
+                    </div>
+                    
+                    <div class="menu-item reveal" data-category="drinks">
+                        <img src="milkshake-morango.jpg" alt="Milk-shake de Morango">
+                        <div class="item-content">
+                           <h3>Milk-shake de Morango</h3>
+                           <p>Um milk-shake refrescante e cremoso, feito com sorvete de morango e pedaços da fruta.</p>
+                           <span class="price">R$ 18,00</span>
+                        </div>
+                    </div>
+
+                    <div class="menu-item reveal" data-category="drinks">
+                        <img src="refris-lata.jpg" alt="Refrigerante Lata">
+                        <div class="item-content">
+                           <h3>Refrigerante Lata (350ml)</h3>
+                           <p>Escolha entre Coca-Cola, Guaraná Antarctica, Fanta Laranja ou Sprite. Geladinho para acompanhar seu lanche!</p>
+                           <span class="price">R$ 6,00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section id="depoimentos" class="testimonials-section">
+            <div class="container">
+                <h2 class="reveal">O que dizem nossos clientes</h2>
+                <div class="testimonial-item reveal">
+                    <p class="testimonial-text">"O melhor hambúrguer que já comi em Bento Gonçalves! O pão é macio, a carne é suculenta e o molho especial é de outro mundo. Virei cliente fiel!"</p>
+                    <span class="testimonial-author">- Joana F.</span>
+                </div>
+                 <div class="testimonial-item reveal">
+                    <p class="testimonial-text">"Atendimento rápido e lanche delicioso. A porção de fritas com cheddar e bacon é gigante e muito saborosa. Recomendo a todos!"</p>
+                    <span class="testimonial-author">- Marcos L.</span>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <section id="contato" class="contact-section">
+            <div class="container">
+                <h2 class="reveal">Fale Conosco</h2>
+                <p class="reveal">Peça pelo telefone, WhatsApp ou encontre nosso endereço!</p>
+                <div class="contact-info">
+                    <div class="info-item reveal">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Rua+da+Gula,+123,+Bento+Gonçalves,+RS" target="_blank" aria-label="Ver no Google Maps">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>Rua da Gula, 123 - Centro<br>Bento Gonçalves, RS</p>
+                        </a>
+                    </div>
+                    <div class="info-item reveal">
+                        <a href="https://wa.me/5554999998888" target="_blank" aria-label="Conversar no WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                            <p>(54) 99999-8888</p>
+                        </a>
+                    </div>
+                    <div class="info-item reveal">
+                        <a href="tel:+555433334444" aria-label="Ligar para o telefone fixo">
+                            <i class="fas fa-phone"></i>
+                            <p>(54) 3333-4444</p>
+                        </a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form reveal">
+                    <input type="text" name="name" placeholder="Seu Nome" required>
+                    <input type="email" name="email" placeholder="Seu E-mail" required>
+                    <textarea name="message" rows="5" placeholder="Sua Mensagem" required></textarea>
+                    <button type="submit" class="btn-primary">Enviar Mensagem</button>
+                </form>
+                <div id="form-message"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Lancheria Sabor Único. Todos os direitos reservados.</p>
+            <div class="social-links">
+                <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://facebook.com/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
